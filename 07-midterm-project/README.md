@@ -95,3 +95,10 @@ Follow these steps to make a prediction:
    ```
 4. Click the **Execute** button.
 5. Scroll down to the **Server response** section to check the response. You should see a `200` status code and a JSON object containing the `heating_load_prediction`.
+
+## 🌐 Live Streamlit App
+
+You can test the model interactively here:
+👉 [Heating Load Prediction App](https://app-test-63h4fyv9d6faucjktsosbv.streamlit.app/)
+
+*(If the app has been idle, click "Yes, get this app back up!" and wait ~30 seconds.)*
