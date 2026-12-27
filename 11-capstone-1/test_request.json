@@ -1,0 +1,14 @@
+{
+  "make": "Toyota",
+  "year": 2020,
+  "VClass": "Midsize Cars",
+  "drive": "Front-Wheel Drive",
+  "trany": "Automatic (S6)",
+  "displ": 2.5,
+  "cylinders": 4.0,
+  "fuelType1": "Regular Gasoline",
+  "mpgData": "N",
+  "is_hybrid": true,
+  "is_manual": false,
+  "is_turbo": false
+}
