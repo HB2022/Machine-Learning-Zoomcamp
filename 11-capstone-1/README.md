@@ -295,5 +295,6 @@ An additional interactive Streamlit UI is maintained in a **separate repository*
 
 - **Streamlit app repo:** https://github.com/HB2022/cpk_streamlit
 - **Live demo:** https://fuel-cpkpredictor.streamlit.app
+    (If the app has been idle, click "Yes, get this app back up!" and wait ~30 seconds.)
 
 This is a bonus UI on top of the required Flask API + Docker service in this repository. The core project deliverables (notebook, `train.py`, `predict.py`, `Dockerfile`) are fully contained here.
